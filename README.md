@@ -43,7 +43,7 @@ Public source links:
 - [Advanced Energy Materials article](https://doi.org/10.1002/aenm.202501152)
 - [Nano Letters article](https://doi.org/10.1021/acs.nanolett.5c00473)
 
-The Nano Letters title follows the publisher’s final title. Other biographical content is selected from the owner’s supplied CV and presentation. Full private context, phone numbers, references’ contact details, and unpublished experimental slides are not part of this repository. The homepage links to public Chinese and English CV PDFs, both without a private phone number.
+The Nano Letters title follows the publisher’s final title. Other biographical content is selected from the owner’s supplied CV and presentation. The homepage links to owner-approved Chinese and English CV PDFs. Private application materials and original source documents unrelated to this release are not part of this repository.
 
 Portrait and project illustrations are from the owner’s supplied materials; they are not a general-purpose asset library.
 
@@ -51,11 +51,4 @@ Portrait and project illustrations are from the owner’s supplied materials; th
 
 The revised site has a portrait-led bilingual homepage, an Energy Storage Materials spotlight, a compact expandable set of paper figures, and selected honors checked against supplied records where available. `editorial.mjs` contains the homepage and honors copy. `gallery.mjs` lists figure metadata and source links. The ESM graphical abstract was supplied by co-author Yu Zhao. The AEM image is Figure 1 from the open-access article (Creative Commons Attribution), extracted directly from the supplied PDF. The JMCA and Joule figures were supplied by co-author Yu Zhao.
 
-To regenerate the public CV assets after editing their source, use WeasyPrint (with Noto Sans CJK SC and DejaVu fonts installed):
-```sh
-node scripts/public-cv.mjs
-for lang in zh en; do
-  weasyprint "/tmp/yu-zhao-cv-$lang.html" "assets/yu-zhao-cv-$lang.pdf"
-done
-```
-Check that both PDFs are one page and only contain contact details intended for public release. GitHub Actions publishes the checked-in assets.
+The current Chinese PDF is the owner-supplied original, and the English PDF is a translation of the same version. Both are published as provided or approved by the owner. Replace the two PDFs directly for future revisions; the historical CV generator does not reproduce this release.
