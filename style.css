@@ -27,7 +27,7 @@ html:lang(zh){--serif:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Source
 :lang(zh) .hero h1{font-weight:600;font-size:clamp(3.2rem,7vw,6.15rem)}
 :lang(zh) .hero h1 span{font-family:Georgia,serif}
 :lang(zh) .section h2,:lang(zh) .contact-section h2{line-height:1.14;font-size:clamp(2.1rem,4.4vw,3.6rem)}
-:lang(zh) .hero-statement{line-height:1.3}
+:lang(zh) .hero-statement{line-height:1.3;max-width:none;text-wrap:balance}
 :lang(zh) .monogram{font-family:Georgia,serif}
 .contact-section :focus-visible{outline-color:#c6dfc8}
 @media(max-width:760px){.project-demo{grid-template-columns:minmax(0,1fr);grid-template-areas:"video" "note"}}
