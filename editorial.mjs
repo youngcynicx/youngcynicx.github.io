@@ -48,6 +48,24 @@ export const editorial = {
   demoTitle:'ChemClaw v0.1 · Dual-arm robot demo',
   demoSummary:'A side-by-side view of the ChemClaw workbench and dual-arm robot during liquid transfer, inventory updates, and reagent consumption logging.',
   demoLink:'Open video (MP4)',
+  harness: {
+   label: 'EMBODIED AGENTS 04',
+   title: 'ChemClaw Harness',
+   subtitle: 'From an experiment request to an executable wet-lab simulation.',
+   overview: 'ChemClaw Harness extends the dual-arm wet-lab prototype into an agent-facing runtime. With a model connected, researchers can describe an experiment in natural language. The harness checks the request against registered protocols, inventory, device capabilities, and workspace constraints.',
+   execution: 'It plans the protocol, workspace layout, and robot motions, validates the campaign, and runs it in MuJoCo. Each run produces clean simulation videos, timestamped evidence, and experiment records.',
+   features: [
+    'Natural language → experiment request',
+    'Protocol / workspace / motion planning',
+    'Simulation → audit → evidence package'
+   ],
+   figureAlt: 'Five stages. 1. Experiment Request, a natural-language task. 2. Agent Runtime parses requirements and checks capabilities. 3. ChemClaw Harness compiles the protocol and plans the schedule, workspace, and motions. 4. Simulation Execution runs MuJoCo with state tracking and an execution audit. 5. Artifacts include overview and overhead videos, a report, and timestamped evidence.',
+   links: [
+    ['Open Showcase', 'https://youngcynicx.github.io/ChemClaw-Showcase/en/'],
+    ['Read Architecture', 'https://youngcynicx.github.io/ChemClaw-Showcase/en/platform/#architecture'],
+    ['Watch Demo', 'https://youngcynicx.github.io/ChemClaw-Showcase/en/evidence/CAM-AA4C4CCE39AC4AD3/#run-detail-viewer']
+   ]
+  },
   aboutLabel:'02 / RESEARCH INTERESTS', projectsLabel:'01 / SELECTED PROJECTS',
   papersGroup:'Figures from the papers · AEM / JMCA / Joule', projectsGroup:'AI for Science · GitHub workflows', expand:'Open full-size figure',
   journeyLabel:'03 / BACKGROUND', awardLabel:'SELECTED HONORS', awardTitle:'Awards & honors',

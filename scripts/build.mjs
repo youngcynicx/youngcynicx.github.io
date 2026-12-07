@@ -5,6 +5,24 @@ import { editorial } from '../editorial.mjs';
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const arrow = '<span aria-hidden="true">↗</span>';
 const external = 'target="_blank" rel="noopener noreferrer"';
+function harnessProject(h, base) {
+  return `<article class="project harness-project" id="chemclaw-harness" aria-labelledby="chemclaw-harness-title">
+  <div class="harness-copy">
+    <p class="eyebrow">${esc(h.label)}</p>
+    <h3 id="chemclaw-harness-title">${esc(h.title)}</h3>
+    <p class="harness-subtitle">${esc(h.subtitle)}</p>
+    <p class="muted">${esc(h.overview)}</p>
+    <p class="muted">${esc(h.execution)}</p>
+    <ul class="tags harness-features" role="list">
+      ${h.features.map(feature => `<li>${esc(feature)}</li>`).join('\n      ')}
+    </ul>
+    <div class="harness-actions">
+      ${h.links.map(([label, url], index) => `<a class="${index === 0 ? 'button' : 'text-link'}" href="${esc(url)}" ${external}>${esc(label)} ${arrow}</a>`).join('\n      ')}
+    </div>
+  </div>
+  <figure class="harness-figure"><img src="${base}assets/chemclaw-harness-flow.svg" width="376" height="385" alt="${esc(h.figureAlt)}" loading="lazy" decoding="async"></figure>
+</article>`;
+}
 function page(key,c) {
   const base = key==='zh' ? './' : '../';
   const ids = ['projects','research','journey','contact'];
@@ -39,7 +57,7 @@ function page(key,c) {
 <div class="header-actions"><a class="language" href="${key==='zh'?'./en/':'../'}" lang="${key==='zh'?'en':'zh-CN'}" aria-label="${key==='zh'?'Switch to English':'切换至中文'}">${key==='zh'?'EN':'中文'}</a></div></div></header>
 <main id="main"><section class="hero wrap" aria-labelledby="hero-title"><div class="hero-copy"><p class="eyebrow hero-eyebrow">${e.eyebrow}</p><h1 id="hero-title">${e.name}</h1><p class="hero-statement">${e.statement}</p><p class="hero-focus">${e.focusLine}</p><p class="hero-intro">${e.intro}</p><div class="hero-actions"><a class="button" href="${base}assets/yu-zhao-cv-${key}.pdf" download>${e.cvLink} <span aria-hidden="true">↓</span></a><a class="text-link" href="#chemclaw-demo">${e.projectCta} <span aria-hidden="true">↘</span></a></div><div class="hero-affiliation"><span>${e.affiliation}</span><span>${e.visit}</span></div></div>
 <figure class="hero-portrait"><div class="portrait-frame"><img src="${base}assets/yu-zhao.jpg" width="1440" height="1080" alt="${e.portraitAlt}" fetchpriority="high"></div></figure></section>
-<section id="projects" class="section projects-section"><div class="wrap"><div class="section-heading"><div><p class="eyebrow section-label">${e.projectsLabel}</p><h2>${c.projectsTitle}</h2></div><p>${c.projectsIntro}</p></div><div class="projects-grid">${c.projects.map(project).join('')}</div></div></section>
+<section id="projects" class="section projects-section"><div class="wrap"><div class="section-heading"><div><p class="eyebrow section-label">${e.projectsLabel}</p><h2>${c.projectsTitle}</h2></div><p>${c.projectsIntro}</p></div><div class="projects-grid">${c.projects.map(project).join('')}${e.harness ? harnessProject(e.harness,base) : ''}</div></div></section>
 <section id="research" class="section wrap"><div class="section-heading"><div><p class="eyebrow section-label">${e.researchLabel}</p><h2>${e.researchTitle}</h2></div><p>${e.researchIntro}</p></div>
 <article class="spotlight"><div class="spotlight-copy"><p class="eyebrow">ENERGY STORAGE MATERIALS / 2026</p><p class="spotlight-role">${p.publications[0].role[key==='zh'?0:1]}</p><h3>${e.esmTitle}</h3><p>${e.esmSummary}</p><p class="esm-citation">${esc(p.publications[0].title)}</p><a class="text-link" href="https://doi.org/10.1016/j.ensm.2026.105323" ${external}>${c.pubLink} ${arrow}</a></div><figure><a href="${base}${esc(featured.image)}" ${external} aria-label="${esc(e.expand+': '+featured.title)}"><img src="${base}${esc(featured.image)}" alt="${esc(featured.alt)}" loading="lazy"></a></figure></article>
 <div class="publications"><div class="publications-heading"><h3>${e.otherPapers}</h3><p>${c.pubSub}</p></div>${p.publications.slice(1).map(pub=>`<article class="publication"><div class="pub-year">${pub.year}<span>${pub.role[key==='zh'?0:1]}</span></div><div><p class="journal">${pub.journal}</p><h4><a href="https://doi.org/${pub.doi}" ${external}>${pub.title}</a></h4><p class="authors">${pub.authors.replace('Y. Zhao','<strong>Y. Zhao</strong>')}</p></div><a class="pub-arrow" href="https://doi.org/${pub.doi}" ${external} aria-label="${c.pubLink}: ${esc(pub.title)}">↗</a></article>`).join('')}</div>
