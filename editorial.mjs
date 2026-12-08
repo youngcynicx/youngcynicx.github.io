@@ -17,6 +17,25 @@ export const editorial = {
   demoTitle:'ChemClaw v0.1 · 双臂实机演示',
   demoSummary:'并排展示工作台和双臂实机的湿实验流程，包括移液、库存更新和试剂消耗记录。',
   demoLink:'打开视频（MP4）',
+  harness: {
+   label: '具身智能体 04',
+   title: 'ChemClaw Harness',
+   subtitle: '从实验需求到可执行的湿实验仿真。',
+   overview: 'ChemClaw Harness 在双臂湿实验原型的基础上，构建了面向智能体的运行时。接入模型后，研究者可以用自然语言描述实验需求。系统会根据已登记的实验协议、试剂库存、设备能力和工位约束校验请求。',
+   execution: '系统随后编译实验协议，安排实验任务，规划工位布局和机械臂运动。验证通过后在 MuJoCo 中执行仿真，并导出全景与俯视视频、带时间戳的执行证据和实验记录。',
+   features: [
+    '自然语言 → 实验请求',
+    '实验协议 / 工位布局 / 运动规划',
+    '仿真 → 执行审计 → 证据包'
+   ],
+   figure: 'chemclaw-harness-flow-zh.svg',
+   figureAlt: '五个阶段。1. 用自然语言提出实验需求。2. 智能体运行时解析需求，核对可用能力。3. ChemClaw Harness 编译协议、调度任务、规划工位与运动。4. MuJoCo 执行仿真，同步追踪状态并记录审计数据。5. 导出全景与俯视视频、报告和带时间戳的证据。',
+   links: [
+    ['查看项目展示', 'https://youngcynicx.github.io/ChemClaw-Showcase/zh/'],
+    ['查看系统架构', 'https://youngcynicx.github.io/ChemClaw-Showcase/zh/platform/#architecture'],
+    ['观看仿真回放', 'https://youngcynicx.github.io/ChemClaw-Showcase/zh/evidence/CAM-AA4C4CCE39AC4AD3/#run-detail-viewer']
+   ]
+  },
   aboutLabel:'02 / RESEARCH INTERESTS', projectsLabel:'01 / SELECTED PROJECTS',
   papersGroup:'展开论文机制图 · AEM / JMCA / Joule', projectsGroup:'AI for Science · GitHub 工作流', expand:'打开大图',
   journeyLabel:'03 / BACKGROUND', awardLabel:'SELECTED HONORS', awardTitle:'奖项与荣誉',
@@ -59,6 +78,7 @@ export const editorial = {
     'Protocol / workspace / motion planning',
     'Simulation → audit → evidence package'
    ],
+   figure: 'chemclaw-harness-flow.svg',
    figureAlt: 'Five stages. 1. Experiment Request, a natural-language task. 2. Agent Runtime parses requirements and checks capabilities. 3. ChemClaw Harness compiles the protocol and plans the schedule, workspace, and motions. 4. Simulation Execution runs MuJoCo with state tracking and an execution audit. 5. Artifacts include overview and overhead videos, a report, and timestamped evidence.',
    links: [
     ['Open Showcase', 'https://youngcynicx.github.io/ChemClaw-Showcase/en/'],

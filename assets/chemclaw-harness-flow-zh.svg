@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 376 385" width="376" height="385" role="img" aria-labelledby="title description" xml:lang="zh-CN">
+  <title id="title">ChemClaw Harness 工作流程</title>
+  <desc id="description">用自然语言描述实验，经智能体解析与能力核对，由 ChemClaw Harness 编译协议、调度任务并规划工作空间与运动，再执行 MuJoCo 仿真，导出视频、报告和执行证据。</desc>
+  <style>
+    text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif; }
+    .title { fill: #142822; font-size: 19px; font-weight: 650; }
+    .detail { fill: #4d6257; font-size: 16px; }
+  </style>
+  <rect width="376" height="385" fill="#f7f6f1" />
+  <g fill="#fcfbf7" stroke="#ccd5cc">
+    <rect x="18.5" y="16.5" width="339" height="54" />
+    <rect x="18.5" y="85.5" width="339" height="54" />
+    <rect x="18.5" y="154.5" width="339" height="65" fill="#e8eee6" stroke="#7f9d8c" />
+    <rect x="18.5" y="234.5" width="339" height="54" />
+    <rect x="18.5" y="303.5" width="339" height="65" />
+  </g>
+  <path d="M18.5 154.5v65" fill="none" stroke="#235b47" stroke-width="3" />
+  <g fill="none" stroke="#235b47" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 71v12m-3.5-3.5 3.5 3.5 3.5-3.5" />
+    <path d="M40 140v12m-3.5-3.5 3.5 3.5 3.5-3.5" />
+    <path d="M40 220v12m-3.5-3.5 3.5 3.5 3.5-3.5" />
+    <path d="M40 289v12m-3.5-3.5 3.5 3.5 3.5-3.5" />
+  </g>
+  <text class="title" x="35" y="40">实验需求</text>
+  <text class="detail" x="35" y="60">用自然语言描述任务</text>
+  <text class="title" x="35" y="109">智能体运行时</text>
+  <text class="detail" x="35" y="129">需求解析 · 能力核对</text>
+  <text class="title" x="35" y="175">ChemClaw Harness</text>
+  <text class="detail" x="35" y="194">协议编译 · 任务调度</text>
+  <text class="detail" x="35" y="212">工位布局 · 运动规划</text>
+  <text class="title" x="35" y="258">仿真执行</text>
+  <text class="detail" x="35" y="278">MuJoCo · 状态追踪 · 执行审计</text>
+  <text class="title" x="35" y="324">实验产物</text>
+  <text class="detail" x="35" y="343">全景与俯视视频</text>
+  <text class="detail" x="35" y="361">报告 · 带时间戳的证据</text>
+</svg>
