@@ -2,7 +2,7 @@
 
 Bilingual personal website for Yu Zhao: embodied agents, AI for Science, and lab automation, grounded in battery research.
 
-**Website:** https://youngcynicx.github.io/  
+**中文：** https://youngcynicx.github.io/ (also https://youngcynicx.github.io/zh/)  
 **English:** https://youngcynicx.github.io/en/
 
 ## Edit and preview
@@ -17,11 +17,12 @@ npm start
 
 Open http://127.0.0.1:4173. Rebuild after editing source files.
 
-- `content.mjs`: bilingual copy, project descriptions, publication metadata, contact information.
+- `homepage.html` contains the V4 body. Keep each English and Chinese translation in adjacent `span.en` and `span.cn` elements with no nested spans inside a translation. Images and video are shared by both languages.
+- `content.mjs` supplies the public profile, canonical origin, language codes and publication references. `editorial.mjs` provides social preview descriptions. `gallery.mjs` lists the paper figures and sources checked at build time.
 - `style.css`: colors, typography, responsive layouts, and print styles.
 - `scripts/build.mjs`: semantic HTML, language routes, metadata, sitemap, and static output.
 - `assets/`: supplied portrait and project workflow illustrations.
-- `app.js`: section highlighting and responsive navigation. The page content and project details work without JavaScript; on narrow screens, scrolling reaches all sections.
+- `app.js` controls the responsive portrait, vial diagram, research index, simulation player, planning chart and publication viewer. Each language is a static document. The language link keeps the current section when JavaScript is available.
 
 ## Deployment
 
@@ -31,7 +32,7 @@ If moving to another account or a custom domain, update `profile.origin` in `con
 
 ## Editorial scope
 
-The homepage leads with the ChemClaw dual-arm demo and selected software projects, followed by publications, background, and contact. The published demo is a wet-lab prototype; ChemClaw-Lab and ChemClaw Max are separately linked software repositories.
+The homepage starts with a personal introduction, then covers lab robotics and scientific agents, wet-lab research, publications, education, activities, honors and contact. ChemClaw Harness shows a MuJoCo simulation. The published demo is a wet-lab prototype; ChemClaw-Lab and ChemClaw Max are separately linked software repositories.
 
 Public source links:
 
@@ -49,6 +50,7 @@ Portrait and project illustrations are from the owner’s supplied materials; th
 
 ## Figures and CVs
 
-The revised site has a portrait-led bilingual homepage, an Energy Storage Materials spotlight, a compact expandable set of paper figures, and selected honors checked against supplied records where available. `editorial.mjs` contains the homepage and honors copy. `gallery.mjs` lists figure metadata and source links. The ESM graphical abstract was supplied by co-author Yu Zhao. The AEM image is Figure 1 from the open-access article (Creative Commons Attribution), extracted directly from the supplied PDF. The JMCA and Joule figures were supplied by co-author Yu Zhao.
+The revised site has a portrait-led bilingual homepage, an Energy Storage Materials spotlight, a compact expandable set of paper figures, and selected honors checked against supplied records where available. Use `homepage.html` to edit visible text, credits and honors. The ESM graphical abstract was supplied by co-author Yu Zhao. The AEM image is Figure 1 from the open-access article (Creative Commons Attribution), extracted directly from the supplied PDF. The JMCA and Joule figures were supplied by co-author Yu Zhao.
 
 The current Chinese PDF is the owner-supplied original, and the English PDF is a translation of the same version. Both are published as provided or approved by the owner. Replace the two PDFs directly for future revisions; the historical CV generator does not reproduce this release.
+
